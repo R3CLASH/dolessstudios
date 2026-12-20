@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 };
 
 const SHOTS = [
-  { src: "/stockroom/dashboard.webp", alt: "Stockroom dashboard with revenue chart, orders and low stock" },
-  { src: "/stockroom/order.webp", alt: "Stockroom order detail with customer, items and totals" },
-  { src: "/stockroom/products.webp", alt: "Stockroom product list with stock levels" },
-  { src: "/stockroom/edit.webp", alt: "Stockroom product editor with photos, price and stock" },
+  { src: "/work/stockroom-dashboard.webp", alt: "Stockroom dashboard with revenue chart, orders and low stock" },
+  { src: "/work/stockroom-order.webp", alt: "Stockroom order detail with customer, items and totals" },
+  { src: "/work/stockroom-products.webp", alt: "Stockroom product list with stock levels" },
+  { src: "/work/stockroom-edit.webp", alt: "Stockroom product editor with photos, price and stock" },
 ];
 
 export default function StockroomPage() {
@@ -49,7 +49,7 @@ export default function StockroomPage() {
           </>
         }
         aside={
-          <Image src="/stockroom/icon.png" alt="Stockroom app icon" width={160} height={160} className="h-32 w-32 rounded-[28px] border border-line sm:h-40 sm:w-40" priority />
+          <Image src="/work/stockroom-icon.png" alt="Stockroom app icon" width={160} height={160} className="h-32 w-32 rounded-[28px] border border-line sm:h-40 sm:w-40" priority />
         }
       />
 
