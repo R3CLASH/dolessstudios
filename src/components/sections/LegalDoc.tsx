@@ -8,7 +8,7 @@ import type { LegalPage } from "@/lib/content";
  *
  * Numbered sections on purpose: it makes a clause easy to point at in an email.
  */
-export function LegalDoc({ page }: { page: LegalPage }) {
+export function LegalDoc({ page }: { page: Pick<LegalPage, "title" | "heavy" | "light" | "intro" | "updated" | "sections"> }) {
   return (
     <>
       <PageHero
